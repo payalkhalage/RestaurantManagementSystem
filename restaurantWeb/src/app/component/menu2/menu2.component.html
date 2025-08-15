@@ -1,0 +1,122 @@
+
+
+
+
+
+
+
+
+<div class="search">
+  <div class="search-container">
+    <div class="search-input-wrapper">
+      <i class="fa fa-search search-icon"></i>
+      <input type="text" [(ngModel)]="searchQuery" (keyup)="onKeyup($event)" placeholder="Search for dishes..."
+        (focus)="updateSuggestions()" />
+      <button *ngIf="searchQuery.length > 0" (click)="clearSearch()" class="clear-search-button">&#10005;</button>
+    </div>
+    <button class="search-btn" (click)="onSearch()">Search</button>
+  </div>
+
+  <div *ngIf="suggestions.length > 0" class="suggestions">
+    <ul>
+      <li *ngFor="let suggestion of suggestions; let i = index" (click)="selectSuggestion(i)"
+        [class.highlighted]="highlightedIndex === i" (mouseenter)="highlightedIndex = i">
+        <i class="fa fa-search suggestion-icon"></i> {{suggestion}}
+      </li>
+    </ul>
+  </div>
+
+  <div *ngIf="filteredDishes.length > 0" class="search-results">
+    <h2>Search Results:</h2>
+    <div class="dishes-grid">
+      <div class="dish-card" *ngFor="let item of filteredDishes; let i = index" (click)="viewDetails(item)"
+        [attr.id]="'dish-' + i">
+        <div class="dish-image">
+          <img [src]="item.dishImage" alt="{{ item.dishName }}" />
+        </div>
+        <div class="dish-details">
+          <h3>{{item.dishName }}</h3>
+          <div class="price-cart-container">
+            <p class="price">Price: RS.{{ item.dishPrice }}</p>
+            <div class="cart-icon">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="noResultsMessage" class="no-results-message">
+    <p>{{noResultsMessage}}</p>
+  </div>
+</div>
+
+
+ <div class="menu">
+  <div class="menu-box">
+    <div class="category-section" id="categorySection" #categorySection>
+      <h1 class="menu-title">Our Menu</h1>
+      <div class="category-grid">
+        <div class="category-card" *ngFor="let category of menuItems" (click)="navigateTo(category.categoryId)">
+          <div class="image-wrapper">
+            <img [src]="category.categoryImage" alt="{{ category.categoryName }}" />
+          </div>
+          <h2>{{ category.categoryName }}</h2>
+        </div>
+      </div>
+    </div>
+
+    <div class="dishes-section" *ngFor="let category of menuItems" [attr.id]="category.categoryId.toString()">
+      <h2 class="category-title">{{ category.categoryName }}</h2>
+      <div class="dishes-grid">
+        <div class="dish-card" *ngFor="let dish of category.dishes; let i = index" (click)="viewDetails(dish)"
+          [attr.id]="'dish-' + i">
+          <div class="dish-image">
+            <img [src]="dish.dishImage" alt="{{ dish.dishName }}" />
+          </div>
+          <div class="dish-details">
+            <h3>{{dish.dishName }}</h3>
+            <div class="price-cart-container">
+              <p class="price">Price: RS.{{ dish.dishPrice }}</p>
+              <div class="cart-icon">
+                <i class="fa-solid fa-cart-shopping"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="back-button" (click)="backToCategories()">Back to Categories</button>
+    </div>
+  </div>
+
+
+
+
+
+ 
+<!-- Overlay for Dish Details -->
+<div class="overlay" *ngIf="selectedDish">
+  <div class="overlay-content">
+    <span class="close-btn" (click)="closeOverlay()">&#10005;</span>
+    <h2>{{ selectedDish.dishName }}</h2>
+    <img [src]="selectedDish.dishImage" alt="{{ selectedDish.dishName }}">
+    <p>{{ selectedDish.description }}</p>
+    <p>Price: RS.{{ selectedDish.dishPrice }}</p>
+    <div class="quantity-selector">
+      <button (click)="decrementQuantity()">&#8722;</button>
+      <input type="number" [(ngModel)]="selectedDishQuantity" min="1">
+      <button (click)="incrementQuantity()">&#43;</button>
+    </div>
+    <div class="cooking-request">
+      <label for="cookingRequest">Any Cooking Request (Optional):</label>
+      <textarea id="cookingRequest" [(ngModel)]="cookingRequest" rows="3"></textarea>
+    </div>
+    <button class="add-to-cart-btn" (click)="addToCart(selectedDish)">
+      <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+    </button>
+  </div>
+</div>
+
+<!-- Alert for Adding to Cart -->
+<div *ngIf="showAlert" class="alert">{{ alertMessage }}</div>

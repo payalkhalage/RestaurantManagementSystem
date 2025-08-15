@@ -1,0 +1,200 @@
+.topheader{
+    width: 100%;
+    height: 60px;
+    border: solid white 2px;
+    background: rgb(161, 75, 14);
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   padding: 0px 10px;
+   box-shadow: 5px 5px 5px rgb(112, 65, 2);
+   overflow: hidden;
+   border-radius: 3px;
+   z-index: 1000; 
+}
+.topheader h2{
+    color: white;
+    font-size: 30px;
+    padding-left: 20px;
+
+}
+
+.topheader .button{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    gap: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.topheader .button button i{
+    color: white;
+}
+.topheader .button button{
+    padding: 8px 12px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+    background: rgb(232, 197, 152);
+    border-radius: 3px;
+    border: 2px solid rgb(232,197,152);
+    
+}
+.header{
+    width: 250px;
+    height: 100vh;
+    background-image: url('bg2.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+    padding: 30px;
+    gap: 20px;
+    box-shadow:  5px 5px 8px rgb(96, 42, 3);
+    position: fixed;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-top: 45px;
+    z-index: 1;
+    overflow-x: hidden;
+    
+
+}
+
+
+.header .links ul {
+   display: flex;
+   flex-direction: column;
+   align-items: start;
+   justify-content: center;
+   gap: 10px;
+   padding-top: 50px;
+   padding-left: 15px;
+   cursor: pointer;
+
+   
+
+}
+.header .links ul .box{
+    width: 170px;
+    height: 40px;
+    
+}
+
+.header .links ul .box:hover{
+    background: rgb(241, 161, 57);
+    border: 2px solid white;
+    box-shadow: 0 2px 5px burlywood;
+    border-radius: 20px;
+    opacity: 1;
+    border: 2px solid rgb(235, 199, 153);
+}
+
+.header .links ul .box a{
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    display: block;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+    padding-left: 15px;
+    padding-top:5px ;
+
+}
+
+
+.header .links ul .box a i{
+    gap: 10px;
+
+}
+.header .links ul button{
+    width: 150px;
+    padding: 8px 16px;
+    font-size: 16px;
+    background: rgb(232, 197, 152);
+    color: black;
+    border: 2px solid rgb(239, 167, 74);
+    border-radius: 3px;
+    /* margin-left: 10px; */
+    cursor: pointer;
+}
+
+.header .add {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding-top: 30px;
+    color:rgb(232, 197, 152);
+}
+.header .add .add1{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
+}
+.header .icon i {
+    font-size: 30px;
+    padding-right: 20px;
+    padding-top: 20px;
+    color: rgb(232, 197, 152);
+    cursor: pointer;
+    
+}
+.header .icon i:hover{
+    font-size: 35px;
+    rotate: 30deg;
+    color: darkorange;
+}
+
+.header .work{
+    padding-top: 20px;
+    color:rgb(232, 197, 152) ;
+   
+}
+.header .work .work1{
+    width: 150px;
+    display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   gap: 10px;
+   padding-top: 10px;
+   border-left: 2px solid rgb(232, 197, 152);
+   
+}
+.header .work .work1 .time{
+    font-size: 14px;
+}
+
+.outlet{
+    width: 100%;
+    height: calc(100vh -75px);
+    margin-top: 20px;
+}
+.active{
+    width: 170px;
+    height: 40px;
+    font-size: 20px !important;
+    color: white !important;
+    /* font-weight: bold !important; */
+    background: rgb(241, 161, 57) !important;
+    border: 2px solid white !important;
+    box-shadow: 0 2px 5px burlywood !important;
+    border-radius: 20px !important;
+    opacity: 1 !important;
+    border: 2px solid rgb(235, 199, 153) !important;
+   
+    
+}
+
+
+
+
+  

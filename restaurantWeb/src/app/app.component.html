@@ -1,0 +1,57 @@
+<div class="topheader">
+  <h2>  Hotel</h2>
+  <div class="button">
+     <button (click)="navigateToCart()" routerLink="/cart" routerLinkActive="active"><i class="fa-solid fa-cart-shopping"></i>  Cart</button>
+    
+      
+     <button routerLink="/myaccount" routerLinkActive="active"><i class="fa-solid fa-circle-user"></i> MY Accont</button>
+  </div>
+</div>
+
+
+
+<div class="header">
+  
+    <div class="links">
+        <ul>
+         <div class="box"><a routerLink="/home" routerLinkActive="active"><i class="fas fa-home"></i>  Home  </a></div>
+         <div class="box"> <a routerLink="/menu2" routerLinkActive="active"><i class="fas fa-utensils"></i>  Menu  </a></div>
+         <div class="box"><a routerLink="/about" routerLinkActive="active"><i class="fas fa-info-circle"></i>   About-us</a></div>
+         <div class="box"><a routerLink="/service" routerLinkActive="active"> <i class="fas fa-concierge-bell"></i>  Services</a></div>
+         <div class="box"><a routerLink="/table-booking" routerLinkActive="active"> <i class="fa fa-calendar-alt"></i> table-booking</a></div>
+         <!-- <i class="fa fa-chair"></i> -->
+          <button  routerLink="/login" routerLinkActive="active"><i class="fas fa-sign-in-alt"></i>  Login</button>
+        </ul>
+        <div class="add">
+            <div class="add1">
+                <i class="fa-solid fa-location-dot"></i>
+            <p>Sai Hotel Bhose-Pati Bhose-K 413315</p>
+            </div>
+            <div class="add1">
+                <i class="fa-solid fa-phone"></i>
+            <p>98814 10382</p>
+            </div>
+        </div>
+    </div>
+    <div class="icon">
+        <i class="fa-brands fa-square-facebook" (click)="openSocial('facebook')"></i>
+        <i class="fa-brands fa-square-instagram" (click)="openSocial('instagram')"></i>
+        
+        <i class="fa-brands fa-square-twitter" (click)="openSocial('twitter')"></i>
+        <i class="fa-brands fa-square-whatsapp" (click)="openSocial('whatsapp')"></i> 
+    </div>
+    <div class="work">
+        <h4>Working hours</h4>
+        <div class="work1">
+        <p>Mon-Fri</p>
+        <p class="time">09:00am-11:00pm</p>
+        <p>Sat & Sun</p>
+        <p class="time">09:00am-12:00am</p>
+        </div>
+    </div>
+    
+</div>
+<div class="outlet">
+  <router-outlet></router-outlet>
+</div>
+<!-- <app-order-tracking></app-order-tracking> -->

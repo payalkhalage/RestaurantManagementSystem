@@ -1,0 +1,100 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+   
+}
+.about{
+    width: 100%;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    flex-direction:row;
+    align-items: center;
+    justify-content: start;
+    background: whitesmoke;
+    
+    border-radius: 3px;
+    padding: 5px 15px;
+    position: fixed;
+    top: 60px;
+    left: 250px;
+    right: 0;
+    margin: 10px 10px 10px 10px;
+    box-shadow: 0 5px 5px rgb(112, 65, 2);
+   background: whitesmoke;
+    /* border: 2px solid red; */
+}
+.about .box{
+    width: 320px;
+    height: 600px;
+    background-color: burlywood;
+    position: relative;
+    margin-top: 50px;
+    margin-left: 180px;
+    padding: 20px 20px;
+    box-shadow: 5px 5px 5px rgb(96, 42, 3);
+   
+   
+}
+.about .box img{
+    width:178px ;
+    height: 196px;
+    border-radius: 50%;
+    position: absolute;
+    left: 65px;
+    top: -91px;
+    border: 2px solid rgb(112, 65, 2) ;
+    
+    /* padding-bottom: 120px ; */
+    background-image: url('https://d1csarkz8obe9u.cloudfront.net/posterpreviews/chef-logo-design-template-bc37fd52e79b37add4062e45c3ecfbf0_screen.jpg?ts=1640919588');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+.about .box i{
+    font-size: 30px;
+    padding: 4px;
+    padding-left: 40px;
+    transition: all ease-in 0.4s;
+    color: rgb(108, 1, 1);
+    margin-top: 50px;
+}
+.about .box i:hover{
+    transform: rotate(347deg);
+    font-size:35px ;
+    cursor: pointer;
+    color: darkorange;
+}
+.about .box p{
+    padding-top: 150px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    text-align: justify;
+    text-justify: inter-word;
+   
+}
+.container{
+    width: 700px;
+    margin-left: 70px;
+    
+}
+.container h2{
+    font-size: 60px;
+    text-align: center;
+    color: rgb(161, 75, 14);
+    font-size: 34px;
+    background-clip: text;
+    -webkit-background-clip:text ;
+    gap: 40px;
+    
+}
+.container p{
+    padding: 20px 20px ;
+    text-align: justify;
+    text-justify: inter-word;
+}

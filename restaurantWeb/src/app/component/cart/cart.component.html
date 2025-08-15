@@ -1,0 +1,66 @@
+<div class="cart">
+    <!-- Progress Bar -->
+    <div class="progress-bar">
+     <div class="progress-line"></div>
+     <!-- <div class="progress-line completed"></div> -->
+     <div class="step active">Cart</div>
+     <div class="step ">Payment</div>
+     <div class="step">Confirmation</div>
+   </div>
+ 
+   <div class="cart-container">
+ 
+     <h2>Cart</h2>
+ 
+     <div *ngIf="cartItems.length > 0; else emptyCart">
+       <div class="order-now">
+         <button class="order-now-btn" (click)="orderNow()">Order Now</button>
+       </div>
+       <div *ngFor="let item of cartItems; let i = index" class="cart-item">
+         <div class="cart-item-row">
+           <img [src]="item.img">
+           <div class="item-details">
+             <h3>{{ item.dish.name }}</h3>
+             <p class="cooking-request">Cooking Request: {{ item.cookingRequest || 'None' }}</p>
+           </div>
+ 
+ 
+           <div class="quantity-control">
+             <button (click)="decrementQuantity(i)" [disabled]="item.quantity <= 1" class="green-btn">-</button>
+             <input type="number" [(ngModel)]="item.quantity" min="1" readonly>
+             <button (click)="incrementQuantity(i)" class="green-btn">+</button>
+           </div>
+ 
+ 
+           <p class="price">Price: RS. {{ item.dish.price }}</p>
+         </div>
+ 
+ 
+         <button class="remove-btn" (click)="removeDish(item.dish.name)"><i class="fa-solid fa-trash-can"></i>
+           Remove</button>
+         <hr>
+       </div>
+ 
+       <div class="total-bill">
+         <h3>Total Bill: RS. {{ totalBill }}</h3>
+       </div>
+ 
+     </div>
+   </div>
+ 
+     
+   <ng-template #emptyCart>
+     <div class="empty-cart">
+       <p>Your cart is empty <i class="fa-regular fa-face-frown-open"></i>.</p>
+     </div>
+   </ng-template>
+ <!-- 
+   <div class="order-now">
+     <button class="order-now-btn" (click)="orderNow()">Order Now</button>
+   </div> -->
+ 
+ 
+ 
+ 
+ 
+ </div>

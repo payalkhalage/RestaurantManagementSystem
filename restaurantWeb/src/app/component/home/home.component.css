@@ -1,0 +1,61 @@
+.home{
+    width: calc(100% -300px);
+    height: 100vh;
+    border: 2px solid  rgb(207, 102, 27);
+    position: fixed;
+    left: 250px;
+    right: 0;
+    top: 60px;
+    margin: 10px 10px;
+    box-shadow: 0 5px 5px rgb(112, 65, 2);
+}
+.home .background{
+    /* width: 100%;
+    height: 100vh; */
+   
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: end;
+   gap: 10px;
+   box-shadow: inset 0px 0px 10px;
+}
+.home .background .par{
+    width: 100%;
+    height:100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url('https://img.freepik.com/free-photo/top-view-circular-food-frame_23-2148723455.jpg?w=900&t=st=1721213143~exp=1721213743~hmac=f77ab00d4273df5bd6171b5b307f3e718626972c95463d983b5678e76dd2b53a');
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   
+}
+.home .background .parent{
+    width: 100%;
+    height: 300px;
+    display: flex;
+    align-items: end;
+    justify-content: center;
+    padding-left: 20px;
+    box-shadow: inset 0px 0px 10px black;
+}
+.home .background .parent img{
+    padding-right: 10px;
+    
+}
+.home .background .parent h3{
+    text-align: center;
+    font-size: 25px;
+    font-family:'Times New Roman', Times, serif;
+}
+.home .background p{
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.home .background h2{
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
